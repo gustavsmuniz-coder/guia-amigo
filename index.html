@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; object-src 'none'; form-action 'none'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self'; img-src 'self'; connect-src 'self'; media-src 'self' blob:; worker-src 'self' blob:">
+  <meta name="referrer" content="no-referrer">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Guia Amigo, projeto estudantil de óculos assistivos para o Encontro Estudantil da Bahia. Conheça o conceito e o plano de testes.">
+  <meta name="theme-color" content="#fff">
+  <title>Guia Amigo | Encontro Estudantil da Bahia</title>
+  <script src="tema.js"></script>
+  <link rel="stylesheet" href="estilo.css">
+  <script src="demo.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+  <header class="topo">
+    <div class="container barra">
+      <a class="marca" href="#inicio"><span class="marca-simbolo" aria-hidden="true"></span>Guia Amigo</a>
+      <nav aria-label="Navegação principal">
+        <a href="#demonstracao">Demonstração</a>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#pesquisa">Pesquisa</a>
+        <a href="#equipe">Equipe</a>
+      </nav>
+      <button class="tema-botao" id="tema" type="button" aria-label="Alternar tema" hidden>
+        <span class="tema-icone" aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+  <main id="conteudo" tabindex="-1">
+    <section id="inicio" class="abertura" aria-labelledby="titulo">
+      <div class="container hero">
+        <div class="intro">
+          <p class="contexto">Encontro Estudantil da Bahia</p>
+          <h1 id="titulo">Óculos que avisam <em>em voz alta</em></h1>
+          <p>O Guia Amigo é um protótipo de óculos assistivos que usa o celular para reconhecer objetos e emitir avisos em português.</p>
+          <a class="botao" href="#demonstracao">Testar a câmera</a>
+        </div>
+        <figure class="hero-imagem">
+          <div class="imagem-quadro">
+            <img src="oculos-sem-fundo.png" alt="Ilustração de óculos escuros com câmera frontal e um fone conectado à haste." width="1774" height="887" fetchpriority="high">
+          </div>
+          <figcaption>Ilustração conceitual do Guia Amigo</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="demonstracao" class="secao" aria-labelledby="titulo-simulacao">
+      <div class="container demo">
+        <div class="demo-texto">
+          <h2 id="titulo-simulacao">Teste com a câmera ao vivo</h2>
+          <p>Aponte para uma cadeira ou mochila. Se o modelo reconhecer o objeto, você recebe um aviso em texto e áudio.</p>
+          <p class="nota privacidade">As imagens são analisadas no aparelho. A demonstração é para testes de bancada.</p>
+        </div>
+        <div class="painel" id="simulador">
+          <p>Ative o JavaScript para usar a câmera ou testar os avisos de exemplo.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="como-funciona" class="secao faixa" aria-labelledby="titulo-funcionamento">
+      <div class="container">
+        <h2 id="titulo-funcionamento">Da câmera ao aviso</h2>
+        <ol class="etapas" role="list">
+          <li><h3>Câmera</h3><p>Na proposta dos óculos, a câmera da armação captura a cena e envia a imagem pela rede Wi-Fi local.</p></li>
+          <li><h3>Celular</h3><p>Um modelo de reconhecimento analisa os quadros em busca de objetos selecionados.</p></li>
+          <li><h3>Áudio</h3><p>Ao identificar um objeto, o celular reproduz uma frase curta em português.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="pesquisa" class="secao" aria-labelledby="titulo-pesquisa">
+      <div class="container pesquisa">
+        <div class="contexto-pesquisa">
+          <h2 id="titulo-pesquisa">Pesquisa e testes</h2>
+          <div class="dado-bahia">
+            <p><strong class="numero">4,3%</strong> da população baiana de 2 anos ou mais declarou muita dificuldade ou incapacidade de enxergar, mesmo usando óculos ou lentes de contato.</p>
+            <a href="https://www.ibge.gov.br/biblioteca/visualizacao/livros/liv102178.pdf#page=48">Censo 2022 do IBGE, tabela 9</a>
+          </div>
+        </div>
+        <div class="metodo">
+          <div><h3>Pergunta de pesquisa</h3><p>Com que frequência e em quanto tempo o protótipo anuncia corretamente objetos em diferentes condições de iluminação?</p></div>
+          <div><h3>Protocolo de bancada</h3><p><strong>30 tentativas</strong> em três cenas, duas condições de iluminação e cinco repetições por combinação. A câmera fica fixa, com distância e posição marcadas.</p></div>
+          <div><h3>O que será medido</h3><p>Acertos, objetos ignorados, falsos alertas e tempo até o início do aviso. Os resultados de bancada ainda estão pendentes.</p><p class="nota">A segurança durante a locomoção exige uma avaliação própria.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="equipe" class="secao faixa" aria-labelledby="titulo-equipe">
+      <div class="container creditos">
+        <div>
+          <h2 id="titulo-equipe">Equipe</h2>
+          <ul class="nomes" role="list">
+            <li>Alane Almeida</li><li>Amanda Almeida</li><li>Laziane Freitas</li><li>Mª Luiza Santana</li><li>Sophya Braga</li>
+          </ul>
+        </div>
+        <div>
+          <h2>Referências</h2>
+          <ul class="lista">
+            <li><a href="https://doi.org/10.1109/access.2023.3285396">Revisão sobre dispositivos vestíveis assistivos, IEEE Access</a></li>
+            <li><a href="https://github.com/espressif/arduino-esp32/tree/master/libraries/ESP32/examples/Camera/CameraWebServer">Exemplo de câmera por Wi-Fi da Espressif</a></li>
+            <li><a href="https://developers.google.com/edge/mediapipe/solutions/vision/object_detector">Detector de objetos MediaPipe, Google</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="rodape">
+    <div class="container barra">
+      <span>Guia Amigo · Projeto estudantil</span>
+      <nav aria-label="Privacidade e uso">
+        <a href="privacidade.html">Privacidade</a>
+        <a href="privacidade.html#cookies">Cookies</a>
+        <a href="privacidade.html#termos">Termos de uso</a>
+        <a href="privacidade.html#exclusao">Excluir dados locais</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
